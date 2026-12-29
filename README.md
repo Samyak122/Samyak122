@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0C4A6E,100:312E81&height=210&section=header&text=Samyak%20Shingankar&fontSize=46&fontColor=F0F6FC&fontAlignY=36&desc=Computer%20Science%20%26%20Engineering%20Student&descSize=18&descAlignY=57" width="100%" alt="Samyak Shingankar, Computer Science and Engineering Student" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0C4A6E,100:312E81&height=210&section=header&text=Samyak%20Shingankar&fontSize=46&fontColor=F0F6FC&fontAlignY=36&desc=Computer%20Science%20and%20Engineering%20Student&descSize=18&descAlignY=57" width="100%" alt="Samyak Shingankar, Computer Science and Engineering Student" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=600&height=50&lines=Aspiring+Cloud+Engineer;Learning+and+building+with+AWS;Full-stack+developer;Exploring+AI+and+Computer+Vision" alt="Aspiring Cloud Engineer" />
 
